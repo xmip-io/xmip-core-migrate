@@ -1,16 +1,14 @@
-# Its own workspace root, so this repository builds on its own.
-[workspace]
-
 [package]
 name = "xmip-core-migrate"
-version = "0.1.0"
-edition = "2024"
-license = "AGPL-3.0-or-later"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
 repository = "https://github.com/IlleNilsson/xmip-core-migrate"
-description = "Translate source-platform configuration into Xmip artifacts and report unsupported concepts."
+description = "Migration: an integration built on another platform moved onto Xmip, the other product's configuration read into Xmip artifacts with a report of what has no equivalent."
+publish.workspace = true
 
 [lib]
 path = "src/lib.rs"
 
-[lints.rust]
-unsafe_code = "forbid"
+[lints]
+workspace = true
