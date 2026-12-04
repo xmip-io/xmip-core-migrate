@@ -3,7 +3,7 @@ name = "xmip-core-migrate"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-migrate"
+repository = "https://github.com/xmip-io/xmip-core-migrate"
 description = "Migration: an integration built on another platform moved onto Xmip, the other product's configuration read into Xmip artifacts with a report of what has no equivalent."
 publish.workspace = true
 
