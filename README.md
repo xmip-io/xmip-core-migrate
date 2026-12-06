@@ -1,17 +1,14 @@
 # xmip-core-migrate
 
-Migration: moving an integration built on another platform onto Xmip. It
-reads the other product's configuration — its bindings, its flows — and
-writes Xmip artifacts from it, with a report of whatever has no equivalent
-in Xmip. It does not emulate the other product's runtime and invents no
-replacement for what it cannot carry over.
+Migration: moving an integration built on another platform, such as
+BizTalk or MuleSoft, onto Xmip. This repository is the estate's one home for
+that code (the owner, 2026-09-22: *xmip-core-migrate is the home for
+migration code*; ADR-0058, amendment 2026-09-22).
 
-It is the estate's one home for migration: ADR-0058, amendment 2026-09-22,
-the owner, *xmip-core-migrate is the home for migration code*. Mounted again
-on 2026-11-28, the owner that day, *Mount the rest, they should have code*,
-before any was written: the estate searched that day read no other product's
-configuration anywhere (ADR-0058, amendment 2026-11-28). It mounts as a
-Capability, where ADR-0058 had it until 2026-09-19.
+No code exists yet. The crate holds no function: it reads no other
+product's configuration and writes no Xmip artifact. It is mounted ahead of
+its code (the owner, 2026-11-28: *Mount the rest, they should have code*;
+ADR-0058, amendment 2026-11-28).
 
 ## Build and test
 
